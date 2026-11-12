@@ -91,3 +91,4 @@ export function buildPaperTheme(isDark: boolean): MD3Theme {
     },
   };
 }
+

@@ -147,3 +147,4 @@ def test_forgot_and_reset_password() -> None:
         assert good_login.status_code == 200
     finally:
         app.dependency_overrides.clear()
+

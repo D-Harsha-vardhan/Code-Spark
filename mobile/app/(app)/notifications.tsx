@@ -83,3 +83,4 @@ const styles = StyleSheet.create({
   itemTitle: { fontSize: 15, fontWeight: "700", flex: 1 },
   body: { fontSize: 13, lineHeight: 19 },
 });
+

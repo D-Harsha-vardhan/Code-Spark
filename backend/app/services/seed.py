@@ -83,3 +83,4 @@ def seed_demo_accounts(db: Session) -> None:
                     )
                 )
     db.commit()
+

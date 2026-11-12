@@ -114,3 +114,4 @@ const styles = StyleSheet.create({
   card: { gap: spacing.md },
   cardTitle: { fontSize: 16, fontWeight: "700" },
 });
+

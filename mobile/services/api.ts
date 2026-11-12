@@ -83,3 +83,24 @@ export interface HealthCheckResponse {
 export async function checkBackendHealth(): Promise<HealthCheckResponse> {
   return apiRequest<HealthCheckResponse>("/health", { skipAuth: true, timeoutMs: 6000 });
 }
+
+export async function apiUpload<T>(path: string, formData: FormData): Promise<T> {
+  const token = await getAccessToken();
+  const response = await fetch(`${env.apiBaseUrl}${path}`, {
+    method: "POST",
+    body: formData,
+    headers: {
+      ...(token ? { Authorization: `Bearer ${token}` } : {}),
+    },
+  });
+
+  const text = await response.text();
+  const data = text ? JSON.parse(text) : null;
+  if (!response.ok) {
+    const detail =
+      (data && typeof data === "object" && "detail" in data && String(data.detail)) ||
+      `Upload failed with status ${response.status}`;
+    throw new ApiError(response.status, detail);
+  }
+  return data as T;
+}

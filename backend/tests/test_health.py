@@ -32,3 +32,4 @@ def test_health_endpoint_ok() -> None:
         assert v1_response.status_code == 200
     finally:
         app.dependency_overrides.clear()
+

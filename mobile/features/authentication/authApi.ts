@@ -98,3 +98,4 @@ export async function fetchDashboardSummary(): Promise<Record<string, any>> {
 export async function fetchAdminUsers(): Promise<UserProfile[]> {
   return apiRequest<UserProfile[]>("/api/v1/dashboard/admin/users");
 }
+

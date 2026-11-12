@@ -26,3 +26,4 @@ def health_check(db: Session = Depends(get_db)) -> JSONResponse:
     )
     http_status = status.HTTP_200_OK if db_ok else status.HTTP_503_SERVICE_UNAVAILABLE
     return JSONResponse(status_code=http_status, content=payload.model_dump(mode="json"))
+

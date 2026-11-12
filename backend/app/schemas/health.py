@@ -12,3 +12,4 @@ class HealthResponse(BaseModel):
     environment: str
     database: str
     timestamp: datetime
+

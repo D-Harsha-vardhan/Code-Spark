@@ -16,3 +16,4 @@ export const useAppStore = create<AppState>((set) => ({
   setThemePreference: (themePreference) => set({ themePreference }),
   setActiveRole: (activeRole) => set({ activeRole }),
 }));
+

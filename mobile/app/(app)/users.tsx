@@ -97,3 +97,4 @@ const styles = StyleSheet.create({
   email: { fontSize: 13 },
   meta: { fontSize: 12 },
 });
+

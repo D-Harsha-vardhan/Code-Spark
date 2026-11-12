@@ -55,3 +55,4 @@ def downgrade() -> None:
         batch_op.drop_column("otp_code")
         batch_op.drop_column("bio")
         batch_op.drop_column("department")
+

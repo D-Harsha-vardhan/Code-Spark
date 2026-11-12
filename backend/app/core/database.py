@@ -48,3 +48,4 @@ def check_db_connection(db: Session | None = None) -> tuple[bool, str]:
     finally:
         if owns_session:
             session.close()
+

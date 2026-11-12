@@ -241,3 +241,4 @@ def mark_notification_read(
     db.commit()
     db.refresh(notif)
     return NotificationOut.model_validate(notif)
+

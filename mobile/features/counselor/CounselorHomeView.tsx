@@ -126,3 +126,4 @@ const styles = StyleSheet.create({
   rowTitle: { fontSize: 14, fontWeight: "600" },
   rowSub: { fontSize: 12 },
 });
+

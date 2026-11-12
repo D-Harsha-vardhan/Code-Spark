@@ -119,3 +119,4 @@ def list_users_for_admin(
     """List all registered accounts (Admin role only)."""
     users = db.scalars(select(User).order_by(User.created_at.desc())).all()
     return [UserPublic.model_validate(u) for u in users]
+

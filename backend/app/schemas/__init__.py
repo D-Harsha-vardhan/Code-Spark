@@ -12,6 +12,15 @@ from app.schemas.auth import (
     UserPublic,
     VerifyOtpRequest,
 )
+from app.schemas.grading import (
+    AcademicRecordOut,
+    AssessmentCreate,
+    AssessmentOut,
+    BenchmarkRequest,
+    BenchmarkResponse,
+    SubmissionApprovalRequest,
+    SubmissionOut,
+)
 from app.schemas.health import HealthResponse
 
 __all__ = [

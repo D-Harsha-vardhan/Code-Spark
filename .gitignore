@@ -16,6 +16,7 @@ venv/
 *.db
 *.sqlite3
 backend/.env
+backend/uploads/
 
 # Node / Expo / Mobile
 node_modules/

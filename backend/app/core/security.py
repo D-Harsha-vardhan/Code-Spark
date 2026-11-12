@@ -43,3 +43,4 @@ def decode_token(token: str) -> dict[str, Any]:
     """Decode and validate a JWT token."""
     settings = get_settings()
     return jwt.decode(token, settings.secret_key, algorithms=[ALGORITHM])
+
