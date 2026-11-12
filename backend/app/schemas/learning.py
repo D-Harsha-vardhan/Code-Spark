@@ -95,3 +95,4 @@ class CurriculumRagResponse(BaseModel):
     query: str
     grounded_explanation: str
     sources: list[dict]
+

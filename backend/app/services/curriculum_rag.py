@@ -95,3 +95,4 @@ def generate_rag_explanation(
         f"References: Grounded across {len(chunks)} approved syllabus chunk(s)."
     )
     return explanation, sources
+

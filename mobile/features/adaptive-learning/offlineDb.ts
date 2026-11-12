@@ -139,3 +139,4 @@ export async function syncPendingSubmissions(): Promise<{ synced: number; error?
     return { synced: 0, error: err instanceof Error ? err.message : "Sync failed" };
   }
 }
+

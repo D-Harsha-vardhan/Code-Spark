@@ -77,3 +77,4 @@ def downgrade() -> None:
     op.drop_index(op.f("ix_dropout_prediction_records_profile_id"), table_name="dropout_prediction_records")
     op.drop_table("dropout_prediction_records")
     op.drop_table("student_academic_profiles")
+

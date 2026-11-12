@@ -58,3 +58,4 @@ class InterventionPlan(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
 
     student_profile: Mapped[StudentAcademicProfile] = relationship(back_populates="interventions")
+

@@ -92,3 +92,4 @@ const styles = StyleSheet.create({
   metricsGrid: { flexDirection: "row", flexWrap: "wrap", gap: spacing.sm },
   gridItem: { fontSize: 12, fontWeight: "600", minWidth: "45%" },
 });
+

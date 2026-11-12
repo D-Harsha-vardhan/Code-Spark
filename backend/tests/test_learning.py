@@ -109,3 +109,4 @@ def test_adaptive_learning_dashboard_quiz_and_rag() -> None:
         assert len(rag_data["sources"]) >= 1
     finally:
         app.dependency_overrides.clear()
+

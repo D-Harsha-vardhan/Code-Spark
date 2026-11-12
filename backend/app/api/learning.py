@@ -225,3 +225,4 @@ def query_curriculum_rag(
         grounded_explanation=explanation,
         sources=sources,
     )
+

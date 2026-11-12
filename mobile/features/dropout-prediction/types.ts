@@ -69,3 +69,4 @@ export interface InterventionPlanItem {
   notes?: string | null;
   created_at: string;
 }
+

@@ -397,3 +397,4 @@ const styles = StyleSheet.create({
   logAction: { fontSize: 12, fontWeight: "800" },
   logNote: { fontSize: 12 },
 });
+

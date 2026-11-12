@@ -304,3 +304,4 @@ def get_student_learning_overview(db: Session, student: User) -> dict:
         "recommended_lessons": recommended_lessons,
         "enrolled_subjects": subjects,
     }
+

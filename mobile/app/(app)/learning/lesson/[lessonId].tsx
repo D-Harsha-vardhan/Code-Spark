@@ -209,3 +209,4 @@ const styles = StyleSheet.create({
   ragItemTitle: { fontSize: 13, fontWeight: "700" },
   ragItemSnippet: { fontSize: 12, fontStyle: "italic", lineHeight: 18 },
 });
+

@@ -1,5 +1,6 @@
 """SQLAlchemy models for EduNexus."""
 
+from app.models.agents import AgentInteraction
 from app.models.dropout import DropoutPredictionRecord, InterventionPlan, StudentAcademicProfile
 from app.models.grading import (
     AcademicRecord,
@@ -25,6 +26,7 @@ from app.models.user import Notification, User, UserRole
 __all__ = [
     "AcademicRecord",
     "AdaptiveQuiz",
+    "AgentInteraction",
     "AnswerSubmission",
     "Assessment",
     "AssessmentQuestion",

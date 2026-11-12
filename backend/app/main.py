@@ -3,6 +3,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from app.api.agents import router as agents_router
 from app.api.auth import router as auth_router
 from app.api.dashboard import router as dashboard_router
 from app.api.dropout import router as dropout_router
@@ -52,6 +53,7 @@ def create_app() -> FastAPI:
     application.include_router(grading_router, prefix=settings.api_v1_prefix)
     application.include_router(learning_router, prefix=settings.api_v1_prefix)
     application.include_router(dropout_router, prefix=settings.api_v1_prefix)
+    application.include_router(agents_router, prefix=settings.api_v1_prefix)
 
     @application.get("/", tags=["Root"])
     def root() -> dict[str, str]:

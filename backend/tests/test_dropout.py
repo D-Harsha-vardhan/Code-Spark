@@ -98,3 +98,4 @@ def test_dropout_prediction_shap_and_interventions() -> None:
         assert patch_plan.json()["status"] == "in_progress"
     finally:
         app.dependency_overrides.clear()
+

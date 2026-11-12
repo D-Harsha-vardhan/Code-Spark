@@ -129,7 +129,7 @@ export default function BenchmarkScreen() {
             </View>
 
             {result.ocr_character_error_rate !== null &&
-            result.ocr_character_error_rate !== undefined ? (
+              result.ocr_character_error_rate !== undefined ? (
               <StatCard
                 label="OCR Character Error Rate (CER)"
                 value={`${(result.ocr_character_error_rate * 100).toFixed(2)}%`}
@@ -203,3 +203,4 @@ const styles = StyleSheet.create({
   rowTitle: { fontSize: 14, fontWeight: "700" },
   rowSub: { fontSize: 12 },
 });
+

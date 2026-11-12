@@ -220,3 +220,4 @@ const styles = StyleSheet.create({
   resultExp: { fontSize: 14, lineHeight: 21 },
   rowBetween: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
 });
+

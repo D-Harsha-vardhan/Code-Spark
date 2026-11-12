@@ -58,3 +58,4 @@ export async function queryCurriculumRag(
     body: JSON.stringify({ query, subject_id: subjectId, top_k: 3 }),
   });
 }
+

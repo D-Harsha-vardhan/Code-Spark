@@ -45,3 +45,4 @@ export async function updateIntervention(
     body: JSON.stringify(payload),
   });
 }
+

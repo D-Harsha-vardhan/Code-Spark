@@ -167,3 +167,4 @@ def downgrade() -> None:
     op.drop_table("concept_prerequisites")
     op.drop_table("concepts")
     op.drop_table("subjects")
+
