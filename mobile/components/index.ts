@@ -1,5 +1,12 @@
 export { AppButton } from "./AppButton";
 export { AppCard } from "./AppCard";
+export { BarChartCard, type ChartDatum } from "./BarChartCard";
 export { EmptyState } from "./EmptyState";
+export { NotificationBell } from "./NotificationBell";
+export { ProgressBar } from "./ProgressBar";
+export { RoleGuard } from "./RoleGuard";
+export { ROLE_TABS, RoleTabBar } from "./RoleTabBar";
 export { ScreenContainer } from "./ScreenContainer";
+export { SearchFilterBar } from "./SearchFilterBar";
+export { StatCard } from "./StatCard";
 export { StatusBadge, type BadgeTone } from "./StatusBadge";
