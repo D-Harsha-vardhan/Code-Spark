@@ -1,5 +1,6 @@
 """SQLAlchemy models for EduNexus."""
 
+from app.models.dropout import DropoutPredictionRecord, InterventionPlan, StudentAcademicProfile
 from app.models.grading import (
     AcademicRecord,
     AnswerSubmission,
@@ -31,11 +32,14 @@ __all__ = [
     "ConceptPrerequisite",
     "CurriculumChunk",
     "CurriculumDocument",
+    "DropoutPredictionRecord",
     "GradingAuditLog",
+    "InterventionPlan",
     "Lesson",
     "Notification",
     "QuestionEvaluation",
     "QuizSubmission",
+    "StudentAcademicProfile",
     "StudentMastery",
     "Subject",
     "User",

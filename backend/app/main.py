@@ -5,6 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.auth import router as auth_router
 from app.api.dashboard import router as dashboard_router
+from app.api.dropout import router as dropout_router
 from app.api.grading import router as grading_router
 from app.api.health import router as health_router
 from app.api.learning import router as learning_router
@@ -50,6 +51,7 @@ def create_app() -> FastAPI:
     application.include_router(dashboard_router, prefix=settings.api_v1_prefix)
     application.include_router(grading_router, prefix=settings.api_v1_prefix)
     application.include_router(learning_router, prefix=settings.api_v1_prefix)
+    application.include_router(dropout_router, prefix=settings.api_v1_prefix)
 
     @application.get("/", tags=["Root"])
     def root() -> dict[str, str]:
