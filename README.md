@@ -2,6 +2,8 @@
 
 AI-powered student success Android mobile application and FastAPI backend addressing adaptive learning & remediation, intelligent subjective grading, and early dropout prediction.
 
+
+> **Support student success with timely insight:** Combine adaptive learning, AI-assisted grading, and early dropout-risk signals in one mobile-and-backend platform.
 ## Repository Structure
 
 - `mobile/` — Expo / React Native / TypeScript / Expo Router Android application
